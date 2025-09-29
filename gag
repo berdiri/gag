@@ -1,0 +1,11 @@
+while true do
+    game:GetService("ReplicatedStorage").GameEvents.SeasonPass.ClaimSeasonPassQuest
+        :FireServer(
+            string.format("%.17f", math.random())
+                .. string.format("%.17f", math.random())
+                .. string.format("%.17f", math.random())
+                .. string.format("%.17f", math.random())
+                .. string.format("%.6f", 3518135813 + math.random())
+        )
+    task.wait(0)
+end
